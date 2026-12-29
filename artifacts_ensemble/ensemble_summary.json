@@ -42,5 +42,5 @@
   ],
   "best_oof_auc": 0.96787,
   "elapsed_seconds": 854.8,
-  "submission_path": "C:\\Users\\krama\\Downloads\\homesite-quote-conversion\\artifacts_ensemble\\submission_ensemble_969.csv"
+  "submission_path": "artifacts_ensemble/submission_ensemble_969.csv"
 }

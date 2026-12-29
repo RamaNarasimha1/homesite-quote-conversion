@@ -62,5 +62,5 @@
   ],
   "auc_gain_vs_untuned": 0.0,
   "elapsed_seconds": 999.6,
-  "submission_path": "C:\\Users\\krama\\Downloads\\homesite-quote-conversion\\artifacts_30cols\\submission_xgb30_tuned.csv"
+  "submission_path": "artifacts_30cols/submission_xgb30_tuned.csv"
 }
