@@ -1,0 +1,47 @@
+{
+  "single_models_oof_auc": {
+    "xgb_d6": 0.96703,
+    "lgb_l63": 0.96695,
+    "cat_d6": 0.96769,
+    "cat_d8_rich": 0.96787,
+    "xgb_d8_rich": 0.96676,
+    "lgb_w127_rich": 0.96679
+  },
+  "fold_aucs_round2": {
+    "cat_d8_rich": [
+      0.96704,
+      0.96813,
+      0.96853,
+      0.96718,
+      0.96853
+    ],
+    "xgb_d8_rich": [
+      0.96649,
+      0.9669,
+      0.96733,
+      0.96598,
+      0.9672
+    ],
+    "lgb_w127_rich": [
+      0.96637,
+      0.96688,
+      0.96735,
+      0.96616,
+      0.96721
+    ]
+  },
+  "blend_prob_oof_auc": 0.96804,
+  "blend_logit_oof_auc": 0.96803,
+  "best_blend": "prob_6model",
+  "best_weights": {
+    "xgb_d6": 0.0872,
+    "lgb_l63": 0.1308,
+    "cat_d6": 0.2595,
+    "cat_d8_rich": 0.5225,
+    "xgb_d8_rich": 0.0,
+    "lgb_w127_rich": 0.0
+  },
+  "best_oof_auc": 0.96804,
+  "elapsed_seconds": 1211.9,
+  "submission_path": "C:\\Users\\krama\\Downloads\\homesite-quote-conversion\\artifacts_ensemble\\submission_ensemble_6model.csv"
+}

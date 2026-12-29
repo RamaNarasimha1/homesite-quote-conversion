@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# CatBoost training logs
+catboost_info/
+
+# Raw Kaggle dataset archives (download separately from Kaggle)
+train.csv.zip
+test.csv.zip
+sample_submission.csv.zip
+train.csv
+test.csv
+
+# Large generated CSVs & numpy OOF/test arrays
+artifacts_30cols/train_30.csv
+artifacts_30cols/test_30.csv
+artifacts_30cols/submission_*.csv
+artifacts_ensemble/submission_*.csv
+artifacts_ensemble/saved_096859_096825/*.csv
+artifacts_ensemble/*.npy
+artifacts_ensemble/saved_096859_096825/*.npy

@@ -1,0 +1,98 @@
+{
+  "n_train": 208602,
+  "n_val": 52151,
+  "n_features_full": 299,
+  "results": {
+    "full_baseline": {
+      "n_features": 299,
+      "val_roc_auc": 0.96533
+    },
+    "xgb_top30": {
+      "n_features": 30,
+      "val_roc_auc": 0.96232
+    },
+    "clustering_30": {
+      "n_features": 30,
+      "val_roc_auc": 0.90292
+    },
+    "pca_30": {
+      "n_features": 30,
+      "val_roc_auc": 0.88821,
+      "explained_variance_ratio_sum": 0.66163
+    }
+  },
+  "overlap_xgb_vs_clustering": [
+    "PersonalField13",
+    "PersonalField82",
+    "PersonalField84",
+    "PersonalField9",
+    "SalesField10",
+    "SalesField1B",
+    "SalesField5",
+    "SalesField9"
+  ],
+  "top30_xgb": [
+    "PropertyField37",
+    "SalesField5",
+    "PropertyField29",
+    "PersonalField9",
+    "PersonalField2",
+    "PersonalField1",
+    "PersonalField12",
+    "PersonalField10A",
+    "PropertyField34",
+    "GeographicField8A",
+    "SalesField1B",
+    "PersonalField82",
+    "SalesField1A",
+    "PersonalField13",
+    "Field9",
+    "PersonalField26",
+    "GeographicField6A",
+    "PersonalField10B",
+    "CoverageField8",
+    "SalesField4",
+    "PersonalField27",
+    "Field6",
+    "PropertyField35",
+    "GeographicField11A",
+    "PersonalField11",
+    "SalesField10",
+    "PersonalField84",
+    "SalesField3",
+    "PersonalField28",
+    "SalesField9"
+  ],
+  "top30_clustering": [
+    "SalesField5",
+    "PersonalField9",
+    "SalesField1B",
+    "PersonalField13",
+    "PersonalField82",
+    "SalesField6",
+    "PersonalField84",
+    "SalesField9",
+    "PropertyField30",
+    "PersonalField19",
+    "PropertyField33",
+    "SalesField10",
+    "PersonalField6",
+    "PersonalField72",
+    "PropertyField7",
+    "PropertyField2A",
+    "GeographicField62B",
+    "GeographicField21A",
+    "PersonalField66",
+    "PersonalField14",
+    "GeographicField63",
+    "PropertyField5",
+    "PersonalField38",
+    "PropertyField27",
+    "GeographicField57B",
+    "PersonalField8",
+    "PropertyField9",
+    "Quote_Day",
+    "SalesField8",
+    "PropertyField10"
+  ]
+}

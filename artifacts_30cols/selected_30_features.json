@@ -1,0 +1,71 @@
+{
+  "selected_method": "xgb_top30_raw",
+  "val_roc_auc": 0.96232,
+  "features": [
+    "PropertyField37",
+    "SalesField5",
+    "PropertyField29",
+    "PersonalField9",
+    "PersonalField2",
+    "PersonalField1",
+    "PersonalField12",
+    "PersonalField10A",
+    "PropertyField34",
+    "GeographicField8A",
+    "SalesField1B",
+    "PersonalField82",
+    "SalesField1A",
+    "PersonalField13",
+    "Field9",
+    "PersonalField26",
+    "GeographicField6A",
+    "PersonalField10B",
+    "CoverageField8",
+    "SalesField4",
+    "PersonalField27",
+    "Field6",
+    "PropertyField35",
+    "GeographicField11A",
+    "PersonalField11",
+    "SalesField10",
+    "PersonalField84",
+    "SalesField3",
+    "PersonalField28",
+    "SalesField9"
+  ],
+  "categorical_features": [
+    "Field6",
+    "CoverageField8",
+    "PropertyField34",
+    "PropertyField37"
+  ],
+  "categorical_mappings": {
+    "Field6": {
+      "A": 0,
+      "B": 1,
+      "C": 2,
+      "D": 3,
+      "E": 4,
+      "F": 5,
+      "J": 6,
+      "K": 7
+    },
+    "CoverageField8": {
+      "T": 0,
+      "U": 1,
+      "V": 2,
+      "W": 3,
+      "X": 4,
+      "Y": 5,
+      "Z": 6
+    },
+    "PropertyField34": {
+      "N": 0,
+      "Y": 1
+    },
+    "PropertyField37": {
+      "N": 0,
+      "Y": 1
+    }
+  }
+}

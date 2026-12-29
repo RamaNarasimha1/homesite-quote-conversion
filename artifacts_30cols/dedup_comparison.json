@@ -1,0 +1,101 @@
+{
+  "results": {
+    "xgb_top30_raw": {
+      "val_roc_auc": 0.96232,
+      "n_features": 30
+    },
+    "xgb_top30_dedup_0.90": {
+      "val_roc_auc": 0.95868,
+      "n_features": 30
+    },
+    "complete_cluster_30": {
+      "val_roc_auc": 0.88502,
+      "n_features": 30
+    },
+    "ward_cluster_30": {
+      "val_roc_auc": 0.93653,
+      "n_features": 30
+    }
+  },
+  "selected_method": "xgb_top30_raw",
+  "selected_30_features": [
+    "PropertyField37",
+    "SalesField5",
+    "PropertyField29",
+    "PersonalField9",
+    "PersonalField2",
+    "PersonalField1",
+    "PersonalField12",
+    "PersonalField10A",
+    "PropertyField34",
+    "GeographicField8A",
+    "SalesField1B",
+    "PersonalField82",
+    "SalesField1A",
+    "PersonalField13",
+    "Field9",
+    "PersonalField26",
+    "GeographicField6A",
+    "PersonalField10B",
+    "CoverageField8",
+    "SalesField4",
+    "PersonalField27",
+    "Field6",
+    "PropertyField35",
+    "GeographicField11A",
+    "PersonalField11",
+    "SalesField10",
+    "PersonalField84",
+    "SalesField3",
+    "PersonalField28",
+    "SalesField9"
+  ],
+  "skipped_redundant_pairs": [
+    {
+      "skipped": "PersonalField1",
+      "kept_instead": "PersonalField2",
+      "abs_spearman": 0.936
+    },
+    {
+      "skipped": "SalesField1A",
+      "kept_instead": "SalesField1B",
+      "abs_spearman": 0.9911
+    },
+    {
+      "skipped": "GeographicField6A",
+      "kept_instead": "GeographicField8A",
+      "abs_spearman": 0.9788
+    },
+    {
+      "skipped": "PersonalField10B",
+      "kept_instead": "PersonalField10A",
+      "abs_spearman": 0.9954
+    },
+    {
+      "skipped": "GeographicField11A",
+      "kept_instead": "GeographicField8A",
+      "abs_spearman": 0.989
+    },
+    {
+      "skipped": "PersonalField28",
+      "kept_instead": "PersonalField27",
+      "abs_spearman": 0.9426
+    }
+  ],
+  "cluster_sizes_top5": {
+    "complete": {
+      "6": 40,
+      "20": 24,
+      "9": 21,
+      "7": 20,
+      "27": 20
+    },
+    "ward": {
+      "24": 64,
+      "1": 30,
+      "30": 16,
+      "2": 15,
+      "4": 15
+    }
+  }
+}
